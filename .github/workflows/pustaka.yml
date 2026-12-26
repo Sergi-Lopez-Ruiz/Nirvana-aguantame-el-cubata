@@ -1,0 +1,14 @@
+name: Rebuild Nirvana with Pustaka
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  nirvana:
+    uses: Sergi-Lopez-Ruiz/Pustaka/.github/workflows/edition.yml@main
+    with:
+      book: Sergi-Lopez-Ruiz/Nirvana-aguantame-el-cubata
+      name: Nirvana

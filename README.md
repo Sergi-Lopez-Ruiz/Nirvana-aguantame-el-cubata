@@ -151,3 +151,5 @@ python ../Pustaka
 ```
 
 La publicación en Pages conserva los dos puntos de entrada del [flujo de publicación](.github/workflows/publish-pages.yml), manual y al publicar una release. La [última versión con el generador integrado](https://github.com/Sergi-Lopez-Ruiz/Nirvana-aguantame-el-cubata/tree/4dbad786d759349d996a107cd872a725f69c7e8d) permite reproducir la estructura anterior.
+
+[Regenerar Nirvana](.github/workflows/pustaka.yml) también se puede ejecutar a mano desde Actions. Cuando Pustaka llama a este flujo, comprueba los cambios del motor antes de instalar las herramientas de generación. La vista previa se guarda en la ejecución del repositorio que la inició. No modifica la web pública.
