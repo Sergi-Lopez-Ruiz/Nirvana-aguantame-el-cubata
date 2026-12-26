@@ -1,0 +1,122 @@
+{
+  "title": "¿Nirvana? ¡Aguántame el cubata!",
+  "subtitle": "Una exploración abierta y revisable del Dharma",
+  "repo_url": "https://github.com/Sergi-Lopez-Ruiz/Nirvana-aguantame-el-cubata",
+  "default_language": "es",
+  "languages": [
+    "es",
+    "en",
+    "de"
+  ],
+  "edition_prefix": "Nirvana_AEC",
+  "chapter_groups": [
+    [
+      -1,
+      -1,
+      -1
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      6
+    ],
+    [
+      2,
+      7,
+      13
+    ],
+    [
+      3,
+      14,
+      18
+    ],
+    [
+      4,
+      19,
+      25
+    ],
+    [
+      5,
+      26,
+      32
+    ],
+    [
+      6,
+      90,
+      98
+    ],
+    [
+      7,
+      99,
+      99
+    ]
+  ],
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+  "discussion_marker": "nirvana-chapter",
+  "landing_link": "Leer en español / Read in Spanish",
+  "presentation": {
+    "es": {
+      "brand_title": "¿Nirvana?",
+      "brand_subtitle": "¡Aguántame el cubata!",
+      "widget_label": "Cerebro interactivo: pulsa los nodos o arrástralos",
+      "widget_reset": "Reiniciar",
+      "subtitle": "Una exploración abierta y revisable del Dharma",
+      "about_text": "Una interpretación del Dharma como modelo para explorar la experiencia, abierta a preguntas, críticas y revisiones.",
+      "unfinished": "Texto en desarrollo: no es una edición definitiva.",
+      "original": "Leer el original en español",
+      "home_title": "Explorar el Dharma sin confundir el mapa con el territorio",
+      "home_description": "Un modelo abierto para observar la experiencia, examinar el sufrimiento y debatir caminos de transformación.",
+      "parts": [
+        "Aprender a mirar",
+        "Un mapa del Dharma",
+        "Aprender a caminar",
+        "Explorar la experiencia",
+        "Más allá del mapa"
+      ]
+    },
+    "en": {
+      "brand_title": "Nirvana?",
+      "brand_subtitle": "Hold My Beer!",
+      "widget_label": "Interactive brain: click or drag the nodes",
+      "widget_reset": "Reset",
+      "subtitle": "An open, revisable exploration of the Dharma",
+      "about_text": "An interpretation of the Dharma as a model for exploring experience, open to questions, criticism and revision.",
+      "unfinished": "Work in progress: not a final edition.",
+      "original": "Read the original in Spanish",
+      "home_title": "Explore the Dharma without mistaking the map for the territory",
+      "home_description": "An open model for observing experience, examining suffering and discussing paths toward transformation.",
+      "parts": [
+        "Learning to observe",
+        "A map of the Dharma",
+        "Learning the path",
+        "Exploring experience",
+        "Beyond the map"
+      ]
+    },
+    "de": {
+      "brand_title": "Nirvana?",
+      "brand_subtitle": "Halt mal mein Bier!",
+      "widget_label": "Interaktives Gehirn: Knoten anklicken oder ziehen",
+      "widget_reset": "Zurücksetzen",
+      "subtitle": "Eine offene, überarbeitbare Erkundung des Dharma",
+      "about_text": "Eine Interpretation des Dharma als Modell zur Erforschung der Erfahrung, offen für Fragen, Kritik und Überarbeitung.",
+      "unfinished": "In Arbeit: keine endgültige Ausgabe.",
+      "original": "Spanisches Original lesen",
+      "home_title": "Den Dharma erkunden, ohne die Karte mit dem Gebiet zu verwechseln",
+      "home_description": "Ein offenes Modell zum Beobachten der Erfahrung, zum Untersuchen von Leiden und zum Diskutieren von Veränderung.",
+      "parts": [
+        "Wahrnehmen lernen",
+        "Eine Karte des Dharma",
+        "Den Weg gehen lernen",
+        "Erfahrung erkunden",
+        "Jenseits der Karte"
+      ]
+    }
+  }
+}

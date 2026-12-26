@@ -137,3 +137,17 @@ Un libro para explorar el Dharma y compartir ideas sobre el despertar.
 - [Second Appendix — Insights: Lessons from a Mind That Is Awakening](docs/en/91-second-appendix-insights-lessons-of-an-awakening-mind.md)
 - [Third Appendix — The Higher Jhānas: A Journey to Nowhere](docs/en/92-third_appendix_the_higher_jhanas.md)
 - [99. Bibliography](docs/en/99-bibliography.md)
+
+## Generación del libro
+
+La web, los PDF y los EPUB se generan con [Pustaka](https://github.com/Sergi-Lopez-Ruiz/Pustaka) desde `main`. El manuscrito está en `docs/`. La configuración editorial se encuentra en `book.json` y `seo.json`. La portada interactiva, sus estilos y la analítica se conservan en `custom/`.
+
+Para generar una copia local, instala las [dependencias de Pustaka](https://github.com/Sergi-Lopez-Ruiz/Pustaka#generación-local) y ejecuta estos comandos desde la raíz de este libro si todavía no tienes Pustaka en el directorio hermano.
+
+```sh
+git clone --branch main --single-branch https://github.com/Sergi-Lopez-Ruiz/Pustaka.git ../Pustaka
+python -m pip install -r ../Pustaka/requirements.txt
+python ../Pustaka
+```
+
+La publicación en Pages conserva los dos puntos de entrada del [flujo de publicación](.github/workflows/publish-pages.yml), manual y al publicar una release. La [última versión con el generador integrado](https://github.com/Sergi-Lopez-Ruiz/Nirvana-aguantame-el-cubata/tree/4dbad786d759349d996a107cd872a725f69c7e8d) permite reproducir la estructura anterior.
