@@ -52,6 +52,7 @@ Un libro para explorar el Dharma y compartir ideas sobre el despertar.
 - [Primer Apéndice - Cuando la mente deja de buscar](docs/es/90_primer_apendice_cuando_la_mente_deja_de_buscar.md)
 - [Segundo Apéndice - Insights: los aprendizajes de una mente que despierta](docs/es/91_segundo_apendice_insights_aprendizajes_mente_despierta.md)
 - [Tercer Apéndice — Las jhānas superiores: viaje a ninguna parte](docs/es/92-tercer_apendice_las_jhanas_superiores.md)
+- [Cuarto Apéndice — Amor en pie de guerra](docs/es/93-cuarto_apendice_amor_en_pie_de_guerra.md)
 - [99. Bibliografía](docs/es/99-bibliografia.md)
 
 ## Inhaltsverzeichnis auf Deutsch
