@@ -1,5 +1,8 @@
 name: Publish multilingual book
 on:
+  push:
+    branches: [main]
+    paths: [book.json]
   release:
     types: [published]
   workflow_dispatch:
@@ -15,3 +18,56 @@ jobs:
       discussions: write
       pages: write
       id-token: write
+
+  confirm_edition:
+    if: github.event_name == 'push'
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: book-editions
+          path: dist
+      - name: Verify live pages and compare all six downloads with the release files
+        run: |
+          python3 - <<'PY'
+          import hashlib, os, time
+          from pathlib import Path
+          from urllib.request import urlopen
+          base = 'https://sergi-lopez-ruiz.github.io/Nirvana-aguantame-el-cubata/'
+          def fetch(path, expected):
+              for i in range(12):
+                  try:
+                      with urlopen(base + path + '?edition=020-' + str(i), timeout=30) as r:
+                          content = r.read()
+                      if expected(content):
+                          print('OK', path, len(content), flush=True)
+                          return content
+                  except OSError as exc:
+                      print(exc, flush=True)
+                  time.sleep(8)
+              raise RuntimeError(path)
+          for lang, suffix in [('es',''),('en','_EN'),('de','_DE')]:
+              for page in ['', '30/', '31/', '32/']:
+                  body = fetch(lang+'/'+page, lambda b: b'V0.2.0' in b)
+                  if page:
+                      assert b'chapter-discuss-link' in body
+              for fmt in ['pdf','epub']:
+                  filename = 'Nirvana_AEC_V020'+suffix+'.'+fmt
+                  expected = (Path('dist')/filename).read_bytes()
+                  assert filename.encode() in body
+                  fetch('downloads/'+filename, lambda b: b==expected)
+                  print(hashlib.sha256(expected).hexdigest(), filename)
+          PY
+      - name: Publish the verified edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.2.0 dist/*.pdf dist/*.epub --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title '¿Nirvana? ¡Aguántame el cubata! · v0.2.0' \
+            --notes 'Primera edición generada con Pustaka. Incluye los capítulos 30, 31 y 32, la revisión de las dos ruedas en el capítulo 9 y las ediciones en español, alemán e inglés. El manuscrito sigue en desarrollo.
+
+          [Español](https://sergi-lopez-ruiz.github.io/Nirvana-aguantame-el-cubata/es/) · [Deutsch](https://sergi-lopez-ruiz.github.io/Nirvana-aguantame-el-cubata/de/) · [English](https://sergi-lopez-ruiz.github.io/Nirvana-aguantame-el-cubata/en/)'
