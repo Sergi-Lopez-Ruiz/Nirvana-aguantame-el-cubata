@@ -1,4 +1,4 @@
-# 31. Das Herz
+# 32. Das Herz
 
 Ich gehe zurück in die Küche.
 
@@ -110,7 +110,7 @@ Ich habe nicht geliefert, was ich liefern sollte.
 
 Lassen wir den Satz mal genau da stehen.
 
-Das war ein Stück meines persönlichen Kreuzwegs. Und so merkwürdig das nach dreißig Kapiteln über den Dharma klingen mag, es hatte auch viel damit zu tun, dass ich wieder zu Gott gefunden habe.
+Das war ein Stück meines persönlichen Kreuzwegs. Und so merkwürdig das nach einunddreißig Kapiteln über den Dharma klingen mag, es hatte auch viel damit zu tun, dass ich wieder zu Gott gefunden habe.
 
 Als ich mir den Kreuzweg Christi noch einmal vor Augen geführt habe, sind mir drei Dinge besonders ans Herz gegangen.
 

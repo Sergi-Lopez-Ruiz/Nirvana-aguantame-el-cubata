@@ -39,6 +39,8 @@ The book refers to discourses from the **Pali Canon**, especially the *Dīgha Ni
 
 - *Dhammacakkappavattana Sutta* (SN 56.11): the Four Noble Truths.
 - *Anattalakkhaṇa Sutta* (SN 22.59): the absence of an independent self in the five aggregates.
+- *Khemaka Sutta* (SN 22.89): the scent of a flower and the lingering sense of “I am”.
+- *Sāriputta Sutta* (SN 55.5): the stream and the Noble Eightfold Path.
 - *Nibbedhika Sutta* (AN 6.63): intention and karma.
 - *Sallatha Sutta* (SN 36.6): the image of the two arrows.
 - *Āhāra Sutta* (SN 46.51): the conditions that nourish the hindrances and the factors of awakening.

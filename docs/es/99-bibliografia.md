@@ -39,6 +39,8 @@ El libro hace referencia a discursos del **Canon pali**, especialmente de las co
 
 - *Dhammacakkappavattana Sutta* (SN 56.11): las Cuatro Nobles Verdades.
 - *Anattalakkhaṇa Sutta* (SN 22.59): la ausencia de un yo independiente en los cinco agregados.
+- *Khemaka Sutta* (SN 22.89): el aroma de la flor y la sensación residual de «yo soy».
+- *Sāriputta Sutta* (SN 55.5): la corriente y el Noble Óctuple Sendero.
 - *Nibbedhika Sutta* (AN 6.63): la intención y el karma.
 - *Sallatha Sutta* (SN 36.6): la imagen de las dos flechas.
 - *Āhāra Sutta* (SN 46.51): las condiciones que alimentan los obstáculos y los factores del despertar.

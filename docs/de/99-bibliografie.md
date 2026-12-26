@@ -39,6 +39,8 @@ Das Buch verweist auf Lehrreden aus dem **Pali-Kanon**, vor allem auf die Sammlu
 
 - *Dhammacakkappavattana Sutta* (SN 56.11): die Vier Edlen Wahrheiten.
 - *Anattalakkhaṇa Sutta* (SN 22.59): das Fehlen eines unabhängigen Selbst in den fünf Aggregaten.
+- *Khemaka Sutta* (SN 22.89): der Duft der Blume und das verbleibende Gefühl „Ich bin“.
+- *Sāriputta Sutta* (SN 55.5): der Strom und der Edle Achtfache Pfad.
 - *Nibbedhika Sutta* (AN 6.63): Absicht und Karma.
 - *Sallatha Sutta* (SN 36.6): das Bild der zwei Pfeile.
 - *Āhāra Sutta* (SN 46.51): die Bedingungen, die Hindernisse und Erwachensfaktoren nähren.

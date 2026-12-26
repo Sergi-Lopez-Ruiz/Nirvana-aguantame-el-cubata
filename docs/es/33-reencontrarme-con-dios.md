@@ -1,4 +1,4 @@
-# 32. Reencontrarme con Dios
+# 33. Reencontrarme con Dios
 
 ## Papá, ¿pero tú has visto la que tienes montada?
 

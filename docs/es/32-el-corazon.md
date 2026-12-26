@@ -1,4 +1,4 @@
-# 31. El corazón
+# 32. El corazón
 
 Vuelvo a la cocina.
 
@@ -110,7 +110,7 @@ Yo no estaba entregando lo que tenía que entregar.
 
 Vamos a dejar esa frase donde está.
 
-Aquello fue parte de mi vía crucis particular. Y, por raro que pueda parecer después de treinta capítulos hablando del Dharma, también tuvo mucho que ver con mi reencuentro con Dios.
+Aquello fue parte de mi vía crucis particular. Y, por raro que pueda parecer después de treinta y un capítulos hablando del Dharma, también tuvo mucho que ver con mi reencuentro con Dios.
 
 Al volver a mirar el vía crucis de Cristo, hay tres cosas que me han llegado especialmente al corazón.
 

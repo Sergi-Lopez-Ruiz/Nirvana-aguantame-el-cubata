@@ -1,4 +1,4 @@
-# 31. The Heart
+# 32. The Heart
 
 I go back to the kitchen.
 
@@ -110,7 +110,7 @@ I wasn't delivering what I was supposed to deliver.
 
 Let's leave that sentence right where it is.
 
-That was part of my own way of the cross. And odd as it may sound after thirty chapters about the Dharma, it also had a great deal to do with my finding my way back to God.
+That was part of my own way of the cross. And odd as it may sound after thirty-one chapters about the Dharma, it also had a great deal to do with my finding my way back to God.
 
 Looking again at Christ's journey to the cross, there are three things in particular I've taken to heart.
 
