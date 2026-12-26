@@ -95,6 +95,7 @@ Un libro para explorar el Dharma y compartir ideas sobre el despertar.
 - [Erster Anhang – Wenn der Geist aufhört zu suchen](docs/de/90-erster-anhang-wenn-der-geist-aufhoert-zu-suchen.md)
 - [Zweiter Anhang – Insights: Erkenntnisse eines erwachenden Geistes](docs/de/91-zweiter-anhang-insights-erkenntnisse-eines-erwachenden-geistes.md)
 - [Dritter Anhang — Die höheren Jhānas: eine Reise ins Nirgendwo](docs/de/92-dritter_anhang_die_hoeheren_jhanas.md)
+- [Vierter Anhang — Liebe auf dem Kriegspfad](docs/de/93-vierter_anhang_liebe_auf_dem_kriegspfad.md)
 - [99. Bibliografie](docs/de/99-bibliografie.md)
 
 ## Contents in English
@@ -137,6 +138,7 @@ Un libro para explorar el Dharma y compartir ideas sobre el despertar.
 - [First Appendix — When the Mind Stops Searching](docs/en/90-first-appendix-when-the-mind-stops-searching.md)
 - [Second Appendix — Insights: Lessons from a Mind That Is Awakening](docs/en/91-second-appendix-insights-lessons-of-an-awakening-mind.md)
 - [Third Appendix — The Higher Jhānas: A Journey to Nowhere](docs/en/92-third_appendix_the_higher_jhanas.md)
+- [Fourth Appendix — Love on the Warpath](docs/en/93-fourth_appendix_love_on_the_warpath.md)
 - [99. Bibliography](docs/en/99-bibliography.md)
 
 ## Generación del libro
