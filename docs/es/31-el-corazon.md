@@ -100,9 +100,87 @@ Luego habrá tiempo de explicar lo que viviste tú, de pedir perdón si correspo
 
 Incluso si ya estoy en paz con el universo.
 
-## Una conversación pendiente
+## Mi vía crucis particular
 
-Me queda alguien con quien tengo una conversación bastante más complicada.
+Lo del trapo queda muy bonito cuando escribo yo las dos partes de la conversación.
+
+En el trabajo tuve unos cuantos follones con mi jefe. Y hay un detalle que, si me permitís ejercer de autor, podría quitar de la historia y quedar bastante mejor.
+
+Yo no estaba entregando lo que tenía que entregar.
+
+Vamos a dejar esa frase donde está.
+
+Aquello fue parte de mi vía crucis particular. Y, por raro que pueda parecer después de treinta capítulos hablando del Dharma, también tuvo mucho que ver con mi reencuentro con Dios.
+
+Al volver a mirar el vía crucis de Cristo, hay tres cosas que me han llegado especialmente al corazón.
+
+La primera es que **el dolor pasa**.
+
+A mí me sirve recordármelo cuando estoy en mitad del asunto y tengo la sensación de que voy a vivir ahí el resto de mi vida. Ahora bien, si eres tú quien está debajo de la cruz y aparezco yo para explicarte que el dolor pasa, entiendo perfectamente que me preguntes si me importaría agarrar un rato por el otro extremo.
+
+La segunda es que **hay que ser compasivo siempre**.
+
+Y aquí tengo un pequeño problema con la palabra *siempre*.
+
+¿También con mi jefe?
+
+Sí.
+
+¿Y con el tío que no estaba entregando?
+
+Joder. También.
+
+La tercera es que **el dolor puede seguir viajando mucho después de que a mí se me haya pasado**.
+
+Me duele algo que me dices. Te contesto con intención de hacerte daño. Durante un instante me siento de puta madre.
+
+Ya se me ha pasado.
+
+¿Y a ti? ¿Qué te acabo de dejar a ti?
+
+El odio alimenta el odio. Una agresión facilita la siguiente. Y a veces el siguiente de la fila ni siquiera estaba en la habitación cuando empezó la discusión.
+
+Ya estamos otra vez con el karma.
+
+## Una causa que se me había olvidado
+
+Puedo dedicar horas a reconstruir todas las condiciones que hicieron que aquel trabajo no estuviese listo. Y puede ser importantísimo averiguarlas, sobre todo si quiero evitar que vuelva a ocurrir.
+
+Pero hay una pregunta que cambia bastante la reunión.
+
+¿Qué condiciones nos faltan para poder entregarlo?
+
+A lo mejor necesito ayuda. A lo mejor hay que cambiar la fecha. A lo mejor lo primero que hace falta es que yo diga, con tiempo suficiente para que el otro pueda hacer algo al respecto, «no llego».
+
+Qué curioso. Para explicar por qué no había entregado, me parecía evidente que todo estaba condicionado. Para pensar en lo que podía pasar a partir de ese momento, se me había olvidado incluirme entre las condiciones.
+
+Si todo está condicionado, mi próxima conversación con mi jefe también va a condicionar algo.
+
+Quizá avanzar sea eso. Dar el siguiente paso con lo que hay. Y, si el paso lo hemos dado en la dirección equivocada, volver sobre nuestros pasos para reparar lo que podamos.
+
+## Un momento, que me falta un jefe
+
+Y aquí es donde se me complicó un poquito el asunto.
+
+¿Y si algún día descubrimos, o redescubrimos, que lo que hoy describimos mediante probabilidades en la mecánica cuántica es causalidad disfrazada de probabilidad?
+
+Es una conjetura mía. Y todavía me queda una duda incluso si resulta que me equivoco y hay azar de verdad.
+
+Si yo no elijo el resultado de tirar un dado, ¿en qué momento, por hacer el dado jodidamente pequeño, aparece mi libre albedrío?
+
+Total, que empecé preguntándome por qué no había entregado un trabajo y acabé preguntándome por el funcionamiento del universo.
+
+Reconozco que, como excusa para justificar un retraso, es bastante ambiciosa.
+
+Y entonces pensé que quizá me convenía hablar con el jefe del local.
+
+Perdón.
+
+Con el *dueño* del local.
+
+A ver qué puñetas está pasando aquí.
+
+## Una conversación pendiente
 
 Llevo tiempo queriendo preguntarle por qué, si tanto nos quiere, hay tanto sufrimiento. Tengo ejemplos, objeciones y alguna propuesta de mejora.
 

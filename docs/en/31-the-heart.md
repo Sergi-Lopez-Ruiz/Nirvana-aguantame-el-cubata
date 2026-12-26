@@ -100,9 +100,87 @@ Later there'll be time to explain what it was like for you, to apologise if you 
 
 Even if I'm already at peace with the universe.
 
-## One conversation left
+## My own way of the cross
 
-There's someone else I need to have a rather more complicated conversation with.
+That bit with the cloth works beautifully when I get to write both sides of the conversation.
+
+I had a few run-ins with my boss at work. And there's one detail I could leave out of the story, if you'll allow me a little artistic licence, and come out of it looking considerably better.
+
+I wasn't delivering what I was supposed to deliver.
+
+Let's leave that sentence right where it is.
+
+That was part of my own way of the cross. And odd as it may sound after thirty chapters about the Dharma, it also had a great deal to do with my finding my way back to God.
+
+Looking again at Christ's journey to the cross, there are three things in particular I've taken to heart.
+
+The first is that **pain passes**.
+
+It helps to remind myself of that when I'm in the thick of it and I feel as though I'm going to spend the rest of my life there. Mind you, if you're the one under the cross and I turn up to explain that pain passes, I'd understand perfectly if you asked me whether I'd mind taking the other end for a bit.
+
+The second is that **we should always be compassionate**.
+
+And here's where I have a slight problem with the word *always*.
+
+Even with my boss?
+
+Yes.
+
+And with the bloke who wasn't delivering?
+
+Shit. Him too.
+
+The third is that **pain can keep travelling long after it's gone away for me**.
+
+Something you say hurts me. I answer with the intention of hurting you. For a moment I feel bloody marvellous.
+
+There. All better.
+
+What about you? What have I just left you with?
+
+Hatred feeds hatred. One act of aggression makes the next one easier. And sometimes the next person in line wasn't even in the room when the argument started.
+
+Here we go again with karma.
+
+## A cause I'd forgotten about
+
+I can spend hours piecing together all the conditions that led to the work not being ready. And it may be enormously important to work those out, especially if I want to keep it from happening again.
+
+But there's a question that changes the course of the meeting considerably.
+
+What else needs to be in place for us to deliver?
+
+Maybe I need help. Maybe we need to move the deadline. Maybe the first thing I need to do is say “I'm not going to make it” while the other person still has time to do something about it.
+
+Funny. When it came to explaining why I hadn't delivered, it seemed obvious to me that everything was conditioned. When I started thinking about what might happen next, I'd forgotten to count myself among the conditions.
+
+If everything is conditioned, my next conversation with my boss is going to shape something too.
+
+Maybe that's what moving forward means. Taking the next step with what we've got. And if we've taken a step in the wrong direction, retracing our steps to put right what we can.
+
+## Hang on, there's one more boss
+
+And this is where things got a little complicated for me.
+
+What if one day we discover, or rediscover, that what we describe today in terms of probabilities in quantum mechanics is causality disguised as probability?
+
+It's a conjecture of mine. And even if I'm wrong and there really is such a thing as chance, I've still got a question.
+
+If I don't get to choose which number comes up when I roll a die, at what point does making the die really fucking tiny give me free will?
+
+So I started out wondering why I hadn't delivered a piece of work and ended up wondering how the universe works.
+
+I'll admit that, as excuses for missing a deadline go, it's pretty ambitious.
+
+And then I thought it might be a good idea to have a word with the manager of the place.
+
+Sorry.
+
+The *owner* of the place.
+
+See what the hell's going on here.
+
+## One conversation left
 
 For some time I've wanted to ask him why, if he loves us so much, there's so much suffering. I've got examples, objections and the odd suggestion for improvement.
 

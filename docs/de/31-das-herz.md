@@ -100,9 +100,87 @@ Später ist noch Zeit, zu erzählen, wie du es erlebt hast, dich gegebenenfalls 
 
 Auch wenn ich mit dem Universum schon im Reinen bin.
 
-## Ein Gespräch steht noch aus
+## Mein persönlicher Kreuzweg
 
-Mit jemandem muss ich noch ein wesentlich komplizierteres Gespräch führen.
+Die Geschichte mit dem Lappen funktioniert wunderbar, wenn ich beide Seiten des Gesprächs selbst schreiben darf.
+
+Bei der Arbeit hatte ich ein paarmal ordentlich Zoff mit meinem Chef. Und da gibt es ein Detail, das ich mir als Autor erlauben könnte wegzulassen. Dann käme ich in der Geschichte erheblich besser weg.
+
+Ich habe nicht geliefert, was ich liefern sollte.
+
+Lassen wir den Satz mal genau da stehen.
+
+Das war ein Stück meines persönlichen Kreuzwegs. Und so merkwürdig das nach dreißig Kapiteln über den Dharma klingen mag, es hatte auch viel damit zu tun, dass ich wieder zu Gott gefunden habe.
+
+Als ich mir den Kreuzweg Christi noch einmal vor Augen geführt habe, sind mir drei Dinge besonders ans Herz gegangen.
+
+Erstens. **Der Schmerz geht vorbei.**
+
+Mir hilft es, mich daran zu erinnern, wenn ich mittendrin stecke und das Gefühl habe, den Rest meines Lebens dort verbringen zu müssen. Wenn allerdings du unter dem Kreuz steckst und ich vorbeikomme, um dir zu erklären, dass der Schmerz vorbeigeht, hätte ich volles Verständnis dafür, wenn du mich fragst, ob ich nicht mal eine Weile am anderen Ende mit anpacken könnte.
+
+Zweitens. **Wir sollten immer Mitgefühl haben.**
+
+Und jetzt habe ich ein kleines Problem mit dem Wort *immer*.
+
+Auch mit meinem Chef?
+
+Ja.
+
+Und mit dem Kerl, der nicht geliefert hat?
+
+Verdammt. Mit dem auch.
+
+Drittens. **Der Schmerz kann noch lange weiterwandern, wenn er bei mir schon längst vorbei ist.**
+
+Du sagst etwas, das mir wehtut. Ich antworte dir mit der Absicht, dich zu verletzen. Einen Augenblick lang fühle ich mich verdammt gut.
+
+Schon vorbei.
+
+Und bei dir? Was habe ich dir gerade hinterlassen?
+
+Hass nährt Hass. Ein Angriff macht den nächsten leichter. Und manchmal war der Nächste in der Reihe nicht mal im Zimmer, als der Streit losging.
+
+Da wären wir wieder beim Karma.
+
+## Eine Ursache hatte ich vergessen
+
+Ich kann Stunden damit verbringen, sämtliche Bedingungen zu rekonstruieren, die dazu geführt haben, dass die Arbeit nicht fertig war. Und es kann ungeheuer wichtig sein, das herauszufinden, vor allem, wenn ich verhindern will, dass es wieder passiert.
+
+Aber eine Frage gibt der Besprechung eine ganz andere Richtung.
+
+Welche Voraussetzungen fehlen uns noch, damit wir liefern können?
+
+Vielleicht brauche ich Hilfe. Vielleicht müssen wir den Termin verschieben. Vielleicht muss ich als Erstes sagen: „Ich schaffe es nicht rechtzeitig.“ Und zwar so früh, dass der andere noch etwas unternehmen kann.
+
+Merkwürdig. Als ich erklären wollte, warum ich nicht geliefert hatte, war mir völlig klar, dass alles bedingt ist. Als ich darüber nachdachte, wie es nun weitergehen könnte, hatte ich vergessen, mich selbst zu den Bedingungen zu zählen.
+
+Wenn alles bedingt ist, wird auch mein nächstes Gespräch mit meinem Chef etwas mitbestimmen.
+
+Vielleicht heißt das ja, weiterzugehen. Mit dem, was da ist, den nächsten Schritt zu tun. Und wenn wir in die falsche Richtung gegangen sind, noch einmal umzukehren und in Ordnung zu bringen, was wir in Ordnung bringen können.
+
+## Moment mal, da fehlt noch ein Chef
+
+Und hier wurde die Sache für mich ein bisschen kompliziert.
+
+Was wäre, wenn wir eines Tages entdecken oder wiederentdecken, dass das, was wir heute in der Quantenmechanik mit Wahrscheinlichkeiten beschreiben, Kausalität ist, die sich als Wahrscheinlichkeit verkleidet hat?
+
+Das ist eine Vermutung von mir. Und selbst wenn ich mich irre und es den Zufall wirklich gibt, bleibt mir noch eine Frage.
+
+Wenn ich mir beim Würfeln die Augenzahl nicht aussuchen kann, ab wann kriege ich dann einen freien Willen, indem ich den Würfel verdammt klein mache?
+
+Angefangen hatte ich mit der Frage, warum ich eine Arbeit nicht abgeliefert hatte. Am Ende wollte ich wissen, wie das Universum funktioniert.
+
+Ich gebe zu, als Ausrede für einen verpassten Termin ist das ziemlich ambitioniert.
+
+Und dann dachte ich, vielleicht sollte ich mal mit dem Geschäftsführer des Ladens reden.
+
+Entschuldigung.
+
+Mit dem *Inhaber* des Ladens.
+
+Mal sehen, was zum Teufel hier eigentlich los ist.
+
+## Ein Gespräch steht noch aus
 
 Ich möchte ihn schon lange fragen, warum es so viel Leid gibt, wenn er uns doch so liebt. Ich habe Beispiele, Einwände und ein paar Verbesserungsvorschläge.
 
