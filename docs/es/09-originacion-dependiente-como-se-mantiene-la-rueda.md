@@ -527,3 +527,43 @@ Y la próxima vez que tengamos la oportunidad de responder con mayor sabiduría 
 Porque quizá el aspecto más importante de la originación dependiente no sea solamente comprender cómo comienza a girar la rueda.
 
 Sino descubrir que no tenemos por qué seguir empujándola.
+
+## ¿Y si son dos ruedas?
+
+Hasta aquí te he hablado de la rueda del saṃsāra. Ahora déjame jugar un poco con la imagen.
+
+Yo me imagino dos ruedas girando en sentidos opuestos.
+
+Una negativa y otra positiva.
+
+¿Te acuerdas de la discusión del principio del capítulo?
+
+Llevo media hora dándole vueltas a lo que me has dicho. Y, por fin, se me ocurre la respuesta perfecta.
+
+Una lástima que te hayas ido a dormir.
+
+Esa es la rueda negativa. Cada vuelta me da un motivo más para seguir discutiendo contigo. Incluso en tu ausencia.
+
+La positiva también se alimenta de lo que sucede en cada vuelta. Te escucho un poco más, entiendo algo que se me había escapado y, al entenderlo, me entran ganas de seguir escuchándote.
+
+Ahora viene lo que a mí me parece increíble.
+
+La rueda negativa se frena. Se para.
+
+Y empieza a girar en el mismo sentido que la positiva.
+
+¿Cómo?
+
+Vuelvo a recordar la conversación. Tengo una memoria cojonuda para estas cosas. Hasta hace un momento la estaba utilizando para recordar, palabra por palabra, lo que me habías dicho.
+
+Y de repente recuerdo, también palabra por palabra, lo que te dije yo.
+
+Joder.
+
+Ahora entiendo la cara que pusiste.
+
+A la mañana siguiente todavía tengo ganas de hablar contigo. Pero esta vez empiezo por preguntarte si te hice daño. Y me quedo a escuchar la respuesta.
+
+La misma facilidad que tengo para darle vueltas a las cosas acaba de ayudarme a comprenderte.
+
+Y ahora tengo dos ruedas empujando en la misma dirección.

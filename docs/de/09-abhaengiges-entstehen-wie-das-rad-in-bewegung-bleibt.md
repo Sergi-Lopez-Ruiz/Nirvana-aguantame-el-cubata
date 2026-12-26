@@ -516,3 +516,43 @@ Und wenn wir die Gelegenheit bekommen, mit mehr Weisheit und Liebe zu reagieren,
 Denn vielleicht ist das Wichtigste am abhängigen Entstehen nicht nur zu verstehen, wie das Rad zu drehen beginnt.
 
 Sondern zu entdecken, dass wir es nicht immer weiter anschieben müssen.
+
+## Und wenn es zwei Räder sind?
+
+Bisher habe ich vom Rad des *saṃsāra* gesprochen. Jetzt möchte ich ein bisschen mit diesem Bild spielen.
+
+Ich stelle mir zwei Räder vor, die sich in entgegengesetzte Richtungen drehen.
+
+Ein negatives und ein positives.
+
+Erinnerst du dich an den Streit am Anfang des Kapitels?
+
+Seit einer halben Stunde geht mir durch den Kopf, was du gesagt hast. Und endlich fällt mir die perfekte Antwort ein.
+
+Schade, dass du schon im Bett bist.
+
+Das ist das negative Rad. Mit jeder Umdrehung finde ich einen weiteren Grund, mit dir zu streiten. Sogar in deiner Abwesenheit.
+
+Auch das positive Rad bekommt mit jeder Umdrehung neuen Schwung. Ich höre dir ein bisschen länger zu, verstehe etwas, das mir entgangen war, und bekomme dadurch Lust, dir weiter zuzuhören.
+
+Jetzt kommt das, was ich so unglaublich finde.
+
+Das negative Rad wird langsamer. Es bleibt stehen.
+
+Und dann dreht es sich in dieselbe Richtung wie das positive.
+
+Wie das?
+
+Ich gehe das Gespräch noch einmal durch. Für solche Sachen habe ich ein verdammt gutes Gedächtnis. Bis eben habe ich es dazu benutzt, mich Wort für Wort daran zu erinnern, was du mir gesagt hast.
+
+Und plötzlich fällt mir, ebenfalls Wort für Wort, wieder ein, was ich dir gesagt habe.
+
+Verdammt.
+
+Jetzt verstehe ich, warum du so geguckt hast.
+
+Am nächsten Morgen will ich immer noch mit dir reden. Diesmal frage ich dich als Erstes, ob ich dir wehgetan habe. Und dann höre ich mir deine Antwort an.
+
+Dass ich die Dinge so gut im Kopf hin und her wälzen kann, hat mir gerade geholfen, dich zu verstehen.
+
+Und jetzt treiben mich beide Räder in dieselbe Richtung.

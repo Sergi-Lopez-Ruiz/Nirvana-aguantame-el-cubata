@@ -516,3 +516,43 @@ And the next time we have an opportunity to respond with greater wisdom and love
 Because perhaps the most important aspect of dependent origination isn't simply understanding how the wheel begins to turn.
 
 It's discovering that we don't have to keep pushing it.
+
+## What if there are two wheels?
+
+So far I've been talking about the wheel of *saṃsāra*. Now let me play with that image a little.
+
+I picture two wheels turning in opposite directions.
+
+One negative, one positive.
+
+Remember the argument at the beginning of the chapter?
+
+I've spent half an hour going over what you said to me. And at last I've come up with the perfect comeback.
+
+Shame you've gone to bed.
+
+That's the negative wheel. Each turn gives me one more reason to keep arguing with you. Even when you're not there.
+
+The positive wheel gains momentum with each turn too. I listen a little longer, pick up on something I'd missed and, once I understand it, I want to keep listening.
+
+Now here's the bit I find incredible.
+
+The negative wheel slows down. It stops.
+
+And it starts turning in the same direction as the positive one.
+
+How?
+
+I replay the conversation. I've got a bloody good memory for these things. Until a moment ago I'd been using it to recall, word for word, what you said to me.
+
+And suddenly I remember, just as clearly, word for word, what I said to you.
+
+Shit.
+
+Now I understand the look on your face.
+
+The next morning I still want to talk to you. This time I start by asking whether I hurt you. And I stick around to hear the answer.
+
+That same knack I have for going over things again and again has just helped me understand you.
+
+And now both wheels are driving me in the same direction.
