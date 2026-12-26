@@ -310,9 +310,7 @@ La experiencia puede ser una fuente de conocimiento sin convertirse en una autor
 
 Y quizá aprender a reconocer sus límites sea una de las formas más importantes de sabiduría.
 
-## ¿Y si nuestro modelo nos está sugiriendo lo que debemos
-
-## encontrar?
+## ¿Y si nuestro modelo nos está sugiriendo lo que debemos encontrar?
 
 Aquí encontramos una dificultad especialmente incómoda.
 
@@ -690,9 +688,7 @@ Otras no.
 
 No necesitamos decidirlo por adelantado.
 
-## La diferencia entre una explicación útil y una verdad
-
-## definitiva
+## La diferencia entre una explicación útil y una verdad definitiva
 
 Quiero insistir en una distinción.
 
@@ -882,9 +878,7 @@ Pero podemos intentar reconocer si está contribuyendo a esos objetivos.
 
 Y, cuando no sea así, preguntarnos por qué.
 
-## ¿Qué haríamos si mañana descubriéramos que estamos
-
-## equivocados?
+## ¿Qué haríamos si mañana descubriéramos que estamos equivocados?
 
 Vamos a imaginar una situación.
 

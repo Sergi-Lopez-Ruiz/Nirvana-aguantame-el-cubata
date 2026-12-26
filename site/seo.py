@@ -74,7 +74,9 @@ def description_from_markdown(source: str, heading: str) -> str:
 def meta_description(lang: str, number: int | None, title: str, source: str | None = None) -> str:
     if number is None:
         return SEO.get("home_descriptions", {}).get(lang, title)
-    override = SEO.get("chapter_descriptions", {}).get(lang, {}).get(str(number))
+    descriptions = SEO.get("chapter_descriptions", {}).get(lang, {})
+    key = "0" if number == -1 else f"{number:02d}"
+    override = descriptions.get(key) or (descriptions.get(str(number)) if number > 0 else None)
     if override:
         return override
     return description_from_markdown(source or "", title)

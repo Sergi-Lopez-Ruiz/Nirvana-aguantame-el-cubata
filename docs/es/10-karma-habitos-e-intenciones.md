@@ -348,9 +348,7 @@ Porque castigarnos nos permite seguir concentrados en lo mal que nos sentimos.
 
 Mientras que aprender nos obliga a mirar lo que realmente sucedió y lo que necesitamos cambiar.
 
-## La sabiduría como transformación de nuestras
-
-## intenciones
+## La sabiduría como transformación de nuestras intenciones
 
 Volvamos a una de las ideas centrales del libro.
 

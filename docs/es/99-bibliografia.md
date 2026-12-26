@@ -52,6 +52,8 @@ El libro hace referencia a discursos del **Canon pali**, especialmente de las co
 
 Pueden consultarse distintas traducciones de estos textos en [SuttaCentral](https://suttacentral.net/). Como sucede con cualquier texto antiguo, conviene distinguir entre lo que dice la fuente, las decisiones de traducción y nuestras propias interpretaciones.
 
+- **Avataṃsaka Sūtra**, 26. [*Daśabhūmika Sūtra*](https://cttbusa.org/avatamsaka/avatamsaka26.asp.html). Las diez tierras del bodhisattva, comentadas en el capítulo 30.
+
 ## Autores y maestros que también hemos mencionado
 
 Hay personas cuyas enseñanzas, conversaciones o ideas han sido importantes en esta exploración, pero **no puedo identificar con seguridad un libro concreto** al que hayamos hecho referencia. Prefiero dejarlo dicho antes que inventar un título.

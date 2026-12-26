@@ -532,9 +532,7 @@ Por eso necesitamos mantener la curiosidad y la humildad.
 
 Y recordar que incluso la sensación de haber comprendido algo profundamente merece ser investigada.
 
-## Vipassanā no consiste en buscar experiencias
-
-## extraordinarias
+## Vipassanā no consiste en buscar experiencias extraordinarias
 
 Hay una tentación que conozco bastante bien.
 

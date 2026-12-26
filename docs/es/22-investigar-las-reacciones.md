@@ -422,9 +422,7 @@ Pero quizá descubramos que algunas reacciones se vuelven menos frecuentes cuand
 
 Y eso puede resultar mucho más sostenible que intentar ganar continuamente una batalla contra nosotros mismos.
 
-## Las soluciones no siempre están donde aparece el
-
-## problema
+## Las soluciones no siempre están donde aparece el problema
 
 Vamos a imaginar una situación diferente.
 

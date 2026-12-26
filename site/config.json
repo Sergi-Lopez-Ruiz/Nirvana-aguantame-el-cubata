@@ -4,6 +4,8 @@
   "repo_url": "https://github.com/Sergi-Lopez-Ruiz/Nirvana-aguantame-el-cubata",
   "default_language": "es",
   "languages": ["es", "en", "de"],
+  "edition_prefix": "Nirvana_AEC",
+  "chapter_groups": [[-1,-1,-1], [0,0,0], [1,1,6], [2,7,13], [3,14,18], [4,19,25], [5,26,32], [6,90,98], [7,99,99]],
   "license": "CC BY-NC-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
 }

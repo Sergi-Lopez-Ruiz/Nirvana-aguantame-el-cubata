@@ -105,7 +105,7 @@ UI = {
   "brand_title":"Nirvana?", "brand_subtitle":"Halt mal mein Bier!", "widget_label":"Interaktives Gehirn: Knoten anklicken oder ziehen", "widget_reset":"Zurücksetzen", "subtitle":"Eine offene, überarbeitbare Erkundung des Dharma", "version_label":"Version", "home":"Startseite", "contents":"Inhalt", "read":"Lesen beginnen", "chapters":"Verfügbare Kapitel", "about":"Über dieses Projekt", "about_text":"Eine Interpretation des Dharma als Modell zur Erforschung der Erfahrung, offen für Fragen, Kritik und Überarbeitung.", "unfinished":"In Arbeit: keine endgültige Ausgabe.", "change":"Diskutieren und vorschlagen", "source":"Markdown-Quelle ansehen", "previous":"Zurück", "next":"Weiter", "in_progress":"Übersetzung in Vorbereitung", "in_progress_text":"In dieser Sprache sind noch keine Kapitel veröffentlicht. Du kannst die spanische Originalfassung lesen.", "missing_translation":"In dieser Sprache nicht verfügbar", "part-1":"Danksagung", "part0":"Prolog", "part1":"I · Wahrnehmen lernen", "part2":"II · Eine Karte des Dharma", "part3":"III · Den Weg gehen lernen", "part4":"IV · Erfahrung erkunden", "part5":"V · Jenseits der Karte", "part6":"Anhänge", "part7":"Bibliographie", "feedback":"Ein Einwand oder Vorschlag?", "feedback_text":"Dieser Text ist offen für Überarbeitungen. Hinterfrage Ideen, benenne Probleme und schlage Verbesserungen auf GitHub Discussions vor.", "original":"Spanisches Original lesen", "license":"Dieses Buch wird unter der Lizenz veröffentlicht", "license_repo":"LICENSE.md auf GitHub lesen", "edit":"In Bearbeitung", "home_title":"Den Dharma erkunden, ohne die Karte mit dem Gebiet zu verwechseln", "home_description":"Ein offenes Modell zum Beobachten der Erfahrung, zum Untersuchen von Leiden und zum Diskutieren von Veränderung.", "language":"Sprache", "progress":"Derzeit verfügbar", "discuss_chapter":"Dieses Kapitel kommentieren", "discuss_hint":"Öffentliche Diskussion auf GitHub. Zum Kommentieren wird ein GitHub-Konto benötigt."}
 }
 
-GROUPS = [(-1,-1,-1),(0,0,0),(1,1,6),(2,7,13),(3,14,18),(4,19,25),(5,26,29),(6,90,98),(7,99,99)]
+GROUPS = CONFIG["chapter_groups"]
 
 
 def route(num: int) -> str:
@@ -165,7 +165,7 @@ def collect() -> dict[str,dict[int,dict]]:
         # Support the previous name during migration, but do not permit duplicates.
         # Recognise translated names, e.g. 0-acknowledgements.md and 0-danksagung.md.
         legacy = path / "agradecimientos.md"
-        candidates = sorted(path.glob("0-*.md"))
+        candidates = sorted(path.glob("0[-_]*.md"))
         if legacy.is_file():
             candidates.append(legacy)
         if len(candidates) > 1:
@@ -213,8 +213,6 @@ def render_markdown(text: str, lang: str, doc_path: Path, all_docs: dict, prefix
     tokens = md.parse(text)
     counters: dict[str,int] = defaultdict(int)
     for token in tokens:
-        if token.type == "heading_open":
-            pass
         if token.type == "inline":
             for child in token.children or []:
                 if child.type in ("link_open", "image"):

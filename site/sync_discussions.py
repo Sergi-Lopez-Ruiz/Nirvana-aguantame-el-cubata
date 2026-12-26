@@ -18,6 +18,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from build import CONFIG, ROOT, collect, route
+from seo import base_url
 
 CATEGORY_NAME = os.getenv("DISCUSSIONS_CATEGORY", "Capítulos").strip()
 GITHUB_GRAPHQL_URL = os.getenv("GITHUB_GRAPHQL_URL", "https://api.github.com/graphql")
@@ -139,8 +140,7 @@ def sync() -> None:
         if not cursor:
             raise RuntimeError("Invalid GitHub Discussions pagination cursor")
 
-    website = CONFIG.get("site_url") or f"https://{owner.lower()}.github.io/{repo}/"
-    website = website.rstrip("/") + "/"
+    website = base_url(CONFIG["repo_url"])
     links: dict[str, dict[str, str]] = {}
     created = 0
     reused = 0

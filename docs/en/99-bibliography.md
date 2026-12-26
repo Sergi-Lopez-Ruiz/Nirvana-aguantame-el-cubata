@@ -52,6 +52,8 @@ The book refers to discourses from the **Pali Canon**, especially the *Dīgha Ni
 
 Different translations of these texts can be consulted at [SuttaCentral](https://suttacentral.net/). As with any ancient text, it is worth distinguishing between what the source says, translation choices, and our own interpretations.
 
+- **Avataṃsaka Sūtra**, 26. [*Daśabhūmika Sūtra*](https://cttbusa.org/avatamsaka/avatamsaka26.asp.html). The ten grounds of the bodhisattva discussed in Chapter 30.
+
 ## Authors and teachers we have also mentioned
 
 Some people's teachings, conversations, or ideas have been important to this exploration, but **I cannot reliably identify a particular book** that we referred to. I prefer to say so rather than invent a title.

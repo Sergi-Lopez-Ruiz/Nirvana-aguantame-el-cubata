@@ -52,6 +52,8 @@ Das Buch verweist auf Lehrreden aus dem **Pali-Kanon**, vor allem auf die Sammlu
 
 Verschiedene Übersetzungen dieser Texte finden sich bei [SuttaCentral](https://suttacentral.net/). Wie bei allen alten Texten sollten wir zwischen dem Wortlaut der Quelle, übersetzerischen Entscheidungen und unseren eigenen Deutungen unterscheiden.
 
+- **Avataṃsaka Sūtra**, 26. [*Daśabhūmika Sūtra*](https://cttbusa.org/avatamsaka/avatamsaka26.asp.html). Die zehn Stufen des Bodhisattva, auf die Kapitel 30 eingeht.
+
 ## Weitere erwähnte Autoren und Lehrer
 
 Es gibt Menschen, deren Lehren, Gespräche oder Gedanken für diese Erkundung wichtig waren, bei denen ich aber **kein bestimmtes von uns besprochenes Buch zuverlässig benennen kann**. Das sage ich lieber offen, statt einen Titel zu erfinden.

@@ -254,9 +254,7 @@ Podemos reconocer conexiones sin eliminar las diferencias.
 
 Y quizá ese sea el principio de nuestro puente.
 
-## La vacuidad: cuando empezamos a cuestionar nuestras
-
-## explicaciones
+## La vacuidad: cuando empezamos a cuestionar nuestras explicaciones
 
 Uno de los desarrollos filosóficos más importantes del Mahāyāna es la reflexión sobre la vacuidad.
 

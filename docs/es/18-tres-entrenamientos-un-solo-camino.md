@@ -328,9 +328,7 @@ Pero sí podemos investigar cómo nuestras acciones contribuyen a configurar nue
 
 Y quizá descubramos que algunas de las mejores condiciones para meditar se crean mucho antes de sentarnos en un cojín.
 
-## La concentración también puede transformar nuestras
-
-## relaciones
+## La concentración también puede transformar nuestras relaciones
 
 La relación funciona en sentido contrario.
 

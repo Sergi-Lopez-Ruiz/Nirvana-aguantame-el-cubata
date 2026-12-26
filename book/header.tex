@@ -41,3 +41,7 @@
   \PackageError{nirvana-license}{Cannot add license to PDF title page}{Check the book documentclass and LaTeX version}%
 }
 \makeatother
+
+% DejaVu Serif lacks Hebrew. Keep the two words together in reading order.
+\newfontfamily\hebrewfont{DejaVu Sans}[Script=Hebrew]
+\newcommand{\hebrewtext}[1]{{\TeXXeTstate=1\hbox{\beginR\hebrewfont #1\endR}}}

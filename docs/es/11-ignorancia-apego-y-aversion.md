@@ -392,9 +392,7 @@ Quizá podamos comprenderlos.
 
 Y, en ocasiones, incluso agradecerles aquello que intentaron hacer por nosotros.
 
-## La sabiduría no tiene por qué ser lo contrario de la
-
-## ignorancia
+## La sabiduría no tiene por qué ser lo contrario de la ignorancia
 
 Aquí llegamos a una de las hipótesis que más me interesan.
 

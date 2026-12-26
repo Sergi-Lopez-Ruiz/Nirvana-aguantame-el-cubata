@@ -254,9 +254,7 @@ La concentración y el bienestar pueden reforzarse mutuamente.
 
 Y aquí quiero detenerme en una hipótesis que me parece especialmente interesante.
 
-## Pīti, la red neuronal por defecto y un posible bucle de
-
-## bienestar
+## Pīti, la red neuronal por defecto y un posible bucle de bienestar
 
 Voy a entrar en un terreno en el que debemos ser especialmente cuidadosos.
 
@@ -610,9 +608,7 @@ No necesitamos escoger entre comprensión y desapego.
 
 Quizá podamos cultivar ambas capacidades.
 
-## La experiencia necesita un marco, pero el marco también
-
-## debe aprender
+## La experiencia necesita un marco, pero el marco también debe aprender
 
 Hay algo más que me parece especialmente importante.
 

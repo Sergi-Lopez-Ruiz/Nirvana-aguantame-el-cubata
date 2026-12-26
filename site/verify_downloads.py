@@ -40,13 +40,15 @@ for lang, edition in langs.items():
         target = f'../downloads/{name}'
         if target not in unquote(html):
             raise SystemExit(f'ERROR: {lang}: missing {fmt} link in {home_file}: {target}')
-        chapter_files = sorted((site_root / lang).glob('[0-9][0-9]/index.html'))
-        if not chapter_files:
-            raise SystemExit(f'ERROR: {lang}: no chapters, but a book edition exists.')
-        chapter_html = chapter_files[0].read_text(encoding='utf-8')
+        chapter_files = sorted(p for p in (site_root / lang).glob('*/index.html')
+                               if p.parent.name.isdigit())
+        if not chapter_files or len(chapter_files) != edition["chapters"]:
+            raise SystemExit(f'ERROR: {lang}: chapter count differs between web and book')
         chapter_target = f'../../downloads/{name}'
-        if chapter_target not in unquote(chapter_html):
-            raise SystemExit(f'ERROR: {lang}: missing {fmt} in chapter page: {chapter_files[0]}')
-        print(f'OK {lang}: {fmt.upper()} {path.stat().st_size:,} bytes; linked on homepage and chapter')
+        for chapter in chapter_files:
+            chapter_html = chapter.read_text(encoding='utf-8')
+            if chapter_target not in unquote(chapter_html):
+                raise SystemExit(f'ERROR: {lang}: missing {fmt} in {chapter}')
+        print(f'OK {lang}: {fmt.upper()} linked on homepage and {len(chapter_files)} pages')
 
 print('SUCCESS: every available PDF/EPUB edition is downloadable on GitHub Pages.')

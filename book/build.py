@@ -21,6 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 BOOK = ROOT / "book"
 CONFIG = json.loads((ROOT / "site/config.json").read_text(encoding="utf-8"))
+SEO = json.loads((ROOT / "site/seo.json").read_text(encoding="utf-8"))
+SITE_URL = (os.getenv("SITE_URL", "").strip() or SEO["site_url"]).rstrip("/")
 REPO_LICENSE_URL = CONFIG["repo_url"].rstrip("/") + "/blob/main/LICENSE.md"
 LICENSE_DEED_URL = CONFIG["license_url"]
 LICENSE_NAME = CONFIG.get("license", "CC BY-NC-SA 4.0")
@@ -63,15 +65,9 @@ LABELS = {
 
 
 def group(num: int) -> int:
-    if num == -1: return -1
-    if num == 0: return 0
-    if 1 <= num <= 6: return 1
-    if 7 <= num <= 13: return 2
-    if 14 <= num <= 18: return 3
-    if 19 <= num <= 25: return 4
-    if 26 <= num <= 29: return 5
-    if 90 <= num <= 98: return 6
-    if num == 99: return 7
+    for part, lo, hi in CONFIG["chapter_groups"]:
+        if lo <= num <= hi:
+            return part
     raise ValueError(f"Chapter number {num:02d} is outside the established structure")
 
 
@@ -118,7 +114,7 @@ def edition_stem(version: str, lang: str) -> str:
         compact = "V" + "".join(matched.groups())
     else:
         compact = re.sub(r"[^A-Za-z0-9_-]+", "_", version).strip("_") or "V010"
-    name = f"Nirvana_AEC_{compact}"
+    name = f"{CONFIG['edition_prefix']}_{compact}"
     if lang != CONFIG["default_language"]:
         name += f"_{lang.upper()}"
     return name
@@ -137,7 +133,7 @@ def assemble(lang: str, docs: dict[int, Path], version: str, reference: set[int]
     text: list[str] = []
     partial_note = ""
     if not complete:
-        missing = ", ".join(f"{x:02d}" for x in sorted(reference - set(docs)))
+        missing = ", ".join(("0" if x == -1 else f"{x:02d}") for x in sorted(reference - set(docs)))
         partial_note = f"> **{lbl['partial']}**. {missing}\n"
     group_seen = set()
     for num, path in docs.items():
@@ -179,9 +175,8 @@ def assemble(lang: str, docs: dict[int, Path], version: str, reference: set[int]
         else:
             depth = 1 if for_pdf or num in (-1, 0) else 2
             text.append(f"\n{'#'*depth} {title} {{#chapter-{'0' if num == -1 else f'{num:02d}'}}}\n")
-        chapter_url = (f"https://sergi-lopez-ruiz.github.io/"
-                       f"Nirvana-aguantame-el-cubata/{lang}/"
-                       f"{'0' if num == -1 else f'{num:02d}'}/")
+        route = "0" if num == -1 else f"{num:02d}"
+        chapter_url = f"{SITE_URL}/{lang}/{route}/"
         # Keep PDF chapters print-ready: no web discussion links.
         # The version and license are provided on the title page / via EPUB metadata.
         if num == min(docs) and partial_note:
@@ -194,16 +189,17 @@ def assemble(lang: str, docs: dict[int, Path], version: str, reference: set[int]
                 in_fence = not in_fence
             if not for_pdf and not in_fence and re.match(r"^#{2,5}\s+", line):
                 line = "#" + line
+            if for_pdf and not in_fence:
+                line = re.sub(r"[\u05d0-\u05ea]+(?: +[\u05d0-\u05ea]+)*",
+                              lambda m: r"\hebrewtext{" + m.group() + "}", line)
             text.append(line)
         if not for_pdf and num != -1:
             text.append(f"\n[{lbl['online']}]({chapter_url})\n")
     return "\n".join(text) + "\n"
 
 
-TRANSLATED_BOOK_TITLES = {
-    "en": "Nirvana? Hold My Beer!",
-    "de": "Nirvana? Halt mal mein Bier!",
-}
+TRANSLATED_BOOK_TITLES = {lang: title for lang, title in SEO["book_titles"].items()
+                          if lang != CONFIG["default_language"]}
 
 
 def subtitle_metadata(lang: str, partial: bool, directory: Path) -> Path:
@@ -224,7 +220,7 @@ def subtitle_metadata(lang: str, partial: bool, directory: Path) -> Path:
 
 
 def metadata_args(lang: str, version: str, partial: bool) -> list[str]:
-    author = CONFIG.get("author", "Sergio López Ruiz")
+    author = CONFIG.get("author") or SEO["author"]
     entries = {
         "title": CONFIG["title"],
         "author": author, "lang": lang, "date": version_caption(lang, version),
@@ -251,9 +247,9 @@ def main() -> None:
     parser.add_argument("--only", nargs="*", help="Restrict generation to one or more configured languages")
     options = parser.parse_args()
     if not shutil.which("pandoc"):
-        raise SystemExit("Pandoc is not installed. See README-BOOKS.md")
+        raise SystemExit("Pandoc is not installed.")
     if not shutil.which("xelatex"):
-        raise SystemExit("XeLaTeX is not installed. See README-BOOKS.md")
+        raise SystemExit("XeLaTeX is not installed.")
     configured = CONFIG["languages"]
     langs = [l for l in configured if not options.only or l in options.only]
     reference = set(discover(CONFIG["default_language"]))
