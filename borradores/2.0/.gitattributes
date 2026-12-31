@@ -1,0 +1,3 @@
+# La rama de trabajo conserva los textos. Los archivos de distribución de Git los omiten.
+* export-ignore
+es/** export-ignore
