@@ -1,5 +1,6 @@
 {
-  "version": "v0.2.0",
+  "version": "2.0",
+  "editions": {"1.0": "docs", "2.0": "borradores/2.0"},
   "title": "¿Nirvana? ¡Aguántame el cubata!",
   "subtitle": "Una exploración abierta y revisable del Dharma",
   "repo_url": "https://github.com/Sergi-Lopez-Ruiz/Nirvana-aguantame-el-cubata",

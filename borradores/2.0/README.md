@@ -1,6 +1,6 @@
 # ¿Nirvana? ¡Aguántame el cubata!
 
-**Versión 2.0 · Borrador de revisión en español**
+**Versión 2.0 · Edición multilingüe en revisión**
 
 Las escenas nuevas y los diálogos en primera persona son recreaciones literarias pendientes de validación por Sergio. El capítulo 1 reproduce la prueba aprobada. Los capítulos 2 a 29 combinan nueva redacción y pasajes conservados. Los cuatro últimos y el material complementario mantienen el texto original.
 
@@ -54,6 +54,6 @@ Para revisar, abre cada capítulo y compáralo con la columna «Original». Las 
 - [Cuarto Apéndice — Amor en pie de guerra](es/93-cuarto_apendice_amor_en_pie_de_guerra.md)
 - [99. Bibliografía](es/99-bibliografia.md)
 
-## Separación editorial
+## Generación
 
-Pustaka toma los capítulos de `docs/<idioma>/`. Esta carpeta queda fuera de esa entrada. Los enlaces comparativos apuntan al manuscrito de la edición vigente dentro del repositorio. La revisión de un texto no autoriza su paso a la edición publicada.
+Pustaka genera la edición 2.0 desde esta carpeta. La 1.0 se conserva en `docs/`. Los capítulos 1 a 29 en inglés y alemán se tradujeron con modelos OPUS-MT, con revisión parcial de títulos y pasajes. Los demás textos conservan las traducciones anteriores.

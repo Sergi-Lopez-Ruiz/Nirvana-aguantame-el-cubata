@@ -1,26 +1,14 @@
-"""Verifica el selector de Pustaka sin generar ninguna edición.
-Desde la raíz del libro, python borradores/2.0/comprobar.py ../Pustaka
-"""
+"""Verifica los inventarios desde la raíz con python borradores/2.0/comprobar.py ../Pustaka"""
+import os
 from pathlib import Path
+import subprocess
 import sys
-import importlib.util
-
-def main():
-    root = Path(__file__).resolve().parents[2]
-    if Path.cwd() != root or len(sys.argv) != 2:
-        raise SystemExit(__doc__)
-    source = Path(sys.argv[1]).resolve() / 'project.py'
-    spec = importlib.util.spec_from_file_location('selector', source)
-    selector = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(selector)
-    for lang in selector.LANGS:
-        files = selector.discover(lang)
-        for path in files.values():
-            if path.resolve().parent != root / 'docs' / lang:
-                raise SystemExit(f'Archivo fuera de la edición vigente: {path}')
-        print(f'{lang} · {len(files)} textos seleccionados de docs/{lang}/')
-    if not selector.discover('es'):
-        raise SystemExit('Falta el manuscrito español de la edición vigente.')
+import json
 
 if __name__ == '__main__':
-    main()
+    if len(sys.argv) != 2:
+        raise SystemExit(__doc__)
+    config = json.loads(Path('book.json').read_text(encoding='utf-8'))
+    for version in config['editions']:
+        subprocess.run([sys.executable, str(Path(sys.argv[1]) / 'tests/test_book.py')],
+                       env=dict(os.environ, PUSTAKA_EDITION=version), check=True)

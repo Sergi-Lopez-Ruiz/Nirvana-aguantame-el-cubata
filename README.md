@@ -1,5 +1,12 @@
 # ¿Nirvana? ¡Aguántame el cubata!
 
+## Ediciones
+
+- [2.0 en español](borradores/2.0/es/) · [Deutsch](borradores/2.0/de/) · [English](borradores/2.0/en/)
+- [1.0 en español](docs/es/) · [Deutsch](docs/de/) · [English](docs/en/)
+
+La web abre la 2.0. El selector superior conserva el capítulo y el idioma. Las nuevas traducciones de la 2.0 son automáticas con correcciones parciales y requieren revisión literaria. Los índices detallados que siguen corresponden a la 1.0.
+
 ## Empieza aquí
 
 Un libro para explorar el Dharma y compartir ideas sobre el despertar.
@@ -146,7 +153,7 @@ Un libro para explorar el Dharma y compartir ideas sobre el despertar.
 
 ## Generación del libro
 
-La web, los PDF y los EPUB se generan con [Pustaka](https://github.com/Sergi-Lopez-Ruiz/Pustaka) desde `main`. El manuscrito está en `docs/`. La configuración editorial se encuentra en `book.json` y `seo.json`. La portada interactiva, sus estilos y la analítica se conservan en `custom/`.
+La web, los PDF y los EPUB se generan con [Pustaka](https://github.com/Sergi-Lopez-Ruiz/Pustaka) desde `main`. Los manuscritos están en `docs/` y `borradores/2.0/`. La configuración editorial se encuentra en `book.json` y `seo.json`. La portada interactiva, sus estilos y la analítica se conservan en `custom/`.
 
 Para generar una copia local, instala las [dependencias de Pustaka](https://github.com/Sergi-Lopez-Ruiz/Pustaka#generación-local) y ejecuta estos comandos desde la raíz de este libro si todavía no tienes Pustaka en el directorio hermano.
 
