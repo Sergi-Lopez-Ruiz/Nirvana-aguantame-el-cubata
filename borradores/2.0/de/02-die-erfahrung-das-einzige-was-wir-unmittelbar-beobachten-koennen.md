@@ -6,7 +6,7 @@ Na, mir doch, Sergio. Du hast mich doch gerade selbst gefragt.
 
 Gut. Und mit welcher Stimme hast du „Na, mir doch, Sergio“ gelesen?
 
-Ich bin wirklich interessiert. Wenn wir uns kennen, dann hast du mich auch gehört. Wenn du dieses Buch zufällig genommen hast, musst du mir eine Stimme geben, ohne irgendeine verdammte Ahnung davon zu haben, wie ich spreche. Vielleicht hast du ein ganzes Kapitel damit, dass du mir argentinischen Akzent gibst.
+Das interessiert mich wirklich. Wenn wir uns kennen, hast du vielleicht meine Stimme gehört. Falls dir dieses Buch zufällig in die Hände gefallen ist, musstest du mir eine Stimme geben, ohne auch nur die leiseste Ahnung zu haben, wie ich klinge. Womöglich sprichst du mir schon ein ganzes Kapitel lang einen argentinischen Akzent zu.
 
 Jetzt lies es nochmal mit der Stimme deiner Mutter.
 
@@ -14,17 +14,17 @@ Kannst du das?
 
 ## Der Mann, der im Buch wohnt
 
-Ich finde es grausam, was wir gerade getan haben. Von wo ich das schreibe, kann ich vorschlagen, dass du deiner Mutter hörst. Du kannst das Buch schließen und es weiter hören. Du kannst dir sogar vorstellen, wie ich über die Worte denken würde, die ich mit den Worten habe.
+Ich finde es ziemlich verrückt, was wir da gerade gemacht haben. Von hier aus, wo ich sitze und schreibe, kann ich dich auf die Idee bringen, die Stimme deiner Mutter zu hören. Du kannst das Buch zuklappen und sie immer noch hören. Du kannst dir sogar vorstellen, was sie zu den ganzen Schimpfwörtern sagen würde, die ich bisher benutzt habe.
 
-Was ich nicht tun kann, ist, mich an deinen Kopf zu binden, um herauszufinden, ob es funktioniert hat. Du liest mir vielleicht still vor und hast nichts gehört. In diesem Fall, bitte behalten Sie das Ergebnis. Ich würde es sehr schwer machen, wenn wir unsere Forschungen anfangen würden, indem wir die Daten fälschen, damit ich das Kapitel richtig ausführe.
+Was ich nicht kann, ist in deinen Kopf zu schauen, um zu sehen, ob es geklappt hat. Vielleicht liest du still vor dich hin und hast überhaupt nichts gehört. Dann halt bitte genau dieses Ergebnis fest. Es wäre mir ausgesprochen unangenehm, wenn wir gleich zu Beginn unserer Untersuchung die Daten fälschen würden, nur damit mein Kapitel funktioniert.
 
-Das ist gerade passiert, auch das mögliche. Was sagt dieser Typ?
+Was dir da gerade passiert ist, einschließlich eines möglichen „Was redet der Typ da eigentlich?“, nenne ich im Folgenden Erfahrung.
 
-Wenn ich einen Türknauf höre, kann ich dir sagen, dass ich einen Schlag gehört habe, dass ich ein Boot getroffen habe und dass ich plötzlich mein Herz in meinem Hals habe. Ich füge hinzu, dass es so geschlossen wurde, damit ich herausfinde, dass sie wütend ist, ich sage dir auch, was in einem anderen Kopf passiert.
+Wenn ich eine Tür zuknallen höre, kann ich dir erzählen, dass es geknallt hat, ich zusammengezuckt bin und mir plötzlich das Herz bis zum Hals schlägt. Sobald ich hinzufüge, „Sie hat die Tür so zugeknallt, damit ich merke, dass sie sauer ist“, erzähle ich dir auch, was meiner Meinung nach im Kopf eines anderen Menschen vorgeht.
 
-Ich habe Schwierigkeiten mit meiner. Stell dir vor, wie sie ist.
+Mit meinem eigenen Kopf habe ich schon genug Schwierigkeiten. Was meinst du, wie das erst mit ihrem ist?
 
-Das Komische ist, dass diese Erklärung auch Teil meiner Erfahrung ist. Ich kann sehen, wie er aussieht, wie überzeugend er sich herausstellt und wie schnell ich bereit bin, um Erklärungen zu bitten. Inzwischen fließt aus dem offenen Fenster noch ein Luftstrom von drei Paar Nasen.
+Das Komische ist, dass auch diese Erklärung zu meiner Erfahrung gehört. Ich kann beobachten, wie sie auftaucht, wie überzeugend sie wirkt und wie schnell ich aufspringe, um jemanden zur Rede zu stellen. Währenddessen zieht es durch das offene Fenster immer noch wie Hechtsuppe.
 
 ## Meine erste große Überraschung
 

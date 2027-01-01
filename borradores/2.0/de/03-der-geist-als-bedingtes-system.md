@@ -4,15 +4,15 @@
 
 Ich treffe wahnsinnig gern abends Entscheidungen. Meine Opferbereitschaft ist verdammt beeindruckend, vor allem, wenn der Sergio von morgen das Opfer bringen muss.
 
-Um halb sechs klingt der Wecker, der die Entscheidung treffen will, mit dem, der sie getroffen hat.
+Um halb sieben klingelt der Wecker. Derjenige, der die Entscheidung umsetzen soll, würde gern mit dem sprechen, der sie getroffen hat.
 
 Er ist nicht da.
 
 ## Protokoll einer ziemlich gut besuchten Sitzung
 
-Man will schlafen. Ein anderer erinnert sich daran, wie gut es ihm gefällt, zu meditieren. Ein Dritter macht eine mathematische Operation von einer erheblichen Komplexität zu beweisen, dass, wenn ich in vier Minuten dusche und Frühstück stehen, kann ich noch zwölf schlafen.
+Einer will schlafen. Ein anderer erinnert sich, wie gut ihm das Meditieren tut. Ein Dritter stellt eine ziemlich komplizierte Rechnung an, um zu beweisen, dass ich noch zwölf Minuten schlafen kann, wenn ich in vier Minuten dusche und im Stehen frühstücke.
 
-Und es gibt einen, der, während wir darüber reden, den Wecker ausgeschaltet hat.
+Und während wir noch beraten, hat einer schon den Wecker ausgeschaltet.
 
 Ich nenne sie alle. Wenn wir das Gehalt nach den Stunden verteilen müssten, die jeder arbeitet, dann würde es mich ein Ei kosten, die Lohnsummen zu machen.
 

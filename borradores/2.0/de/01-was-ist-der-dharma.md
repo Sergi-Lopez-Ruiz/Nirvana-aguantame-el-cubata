@@ -20,11 +20,11 @@ Die Wut ist echt.
 
 ## Wir haben ein kleines Problem
 
-Stell dir vor, du hast eine Maschine, die unangenehme Erfahrungen abbildet, völlig neue erschaffen und dich für Ereignisse leiden lässt, die noch nicht passiert sind und die mit etwas Glück nie passieren werden.
+Stell dir eine Maschine vor, die unangenehme Erfahrungen abspielen, völlig neue erfinden und dich wegen Dingen leiden lassen kann, die noch gar nicht passiert sind und mit etwas Glück nie passieren werden.
 
 Und jetzt stell dir vor, du musst rund um die Uhr mit dieser Maschine leben.
 
-Und dass du die verdammte Bedienungsanleitung nicht findest.
+Und du findest die verdammte Bedienungsanleitung nicht.
 
 Willkommen in der menschlichen Erfahrung.
 
@@ -36,9 +36,9 @@ Können wir etwas dagegen tun?
 
 Und wenn wir können, was zum Teufel müssen wir tun?
 
-Ich weiß nicht, ob Sie die dritte Frage genau so formuliert haben.
+Ob er die dritte Frage genau so formuliert hat, weiß ich nicht.
 
-Sie hat einige Lehren entwickelt, die bis heute gekommen sind und die den Grund dafür darstellen, warum wir jetzt dieses Buch teilen.
+Jedenfalls entwickelte er eine Lehre, die bis heute überliefert ist. Ihr verdanken wir es, dass du und ich uns gerade dieses Buch teilen.
 
 Der Dharma.
 
@@ -46,67 +46,67 @@ Der Dharma.
 
 Hier beginnt eine meiner Schwierigkeiten mit dem Buddhismus.
 
-Man fragt sich, was ein Wort bedeutet, und man muss am Ende noch sieben weitere verstehen, zwei tote Sprachen lernen und herausfinden, zu welcher Schule der Herr gehört, der Ihnen die Erklärung gibt.
+Du fragst, was ein Wort bedeutet, und am Ende musst du sieben weitere verstehen, zwei tote Sprachen lernen und herausfinden, welcher Schule der Herr angehört, der dir das alles erklärt.
 
 *Dharma* ist ein Wort aus dem Sanskrit. Auf Pali heißt es *Dhamma*.
 
-Je nach Kontext kann es sich um die Lehren des Buddha, um die Phänomene, die wir erleben, um die Natur der Dinge und um einige weitere Fragen handeln, die wir, wenn es dir recht ist, im Moment ruhig lassen werden.
+Je nach Zusammenhang kann es die Lehre des Buddha bezeichnen, die Phänomene, die wir erleben, die Natur der Dinge und noch einiges mehr, das wir vorerst beiseitelassen, wenn du einverstanden bist.
 
 Wenn ich das Wort Dharma in diesem Buch gebrauche, werde ich normalerweise über buddhistische Lehren und Praktiken sprechen.
 
-Wenn Sie mir eine kleine Lizenz gestatten, gibt es einen Weg, um zu verstehen, was ich besonders attraktiv finde.
+Wenn du mir ein bisschen dichterische Freiheit zugestehst, gibt es aber eine Lesart, die mir besonders gut gefällt.
 
 Erinnerst du dich an die Bedienungsanleitung?
 
-Wie sich herausstellt, versuchte jemand schon seit Jahrhunderten, es zu schreiben.
+Vielleicht versucht ja schon seit ein paar Jahrhunderten jemand, sie zu schreiben.
 
 ## Mal sehen, ob ich das richtig verstanden habe
 
-Angenommen, ich stoße mir den kleinen Zeh an den Fuß.
+Nehmen wir an, ich stoße mir den kleinen Zeh am Bettpfosten.
 
 Es tut weh.
 
 Sehr.
 
-In den folgenden Sekunden erfahre ich, dass ich noch ein außergewöhnlich spanisch reicher Wortschatz habe.
+In den nächsten Sekunden stelle ich fest, dass mein spanischer Wortschatz immer noch außerordentlich reichhaltig ist.
 
 Bis dahin können wir uns wohl alle verstehen.
 
-Aber dann beginnt eine Untersuchung.
+Und dann beginnen die Ermittlungen.
 
-Wer hat das Bett bewegt?
+Wer zum Teufel hat das Bett verschoben?
 
 Weil das Bett gestern nicht da war.
 
-Nun, er war da.
+Na gut, doch. Es stand da.
 
-Er ist seit acht Jahren da.
+Und zwar seit acht Jahren.
 
-Wie kann ich nur so ein Arsch sein, dass ich mich immer noch mit einem Bett verprügeln muss, das seit acht Jahren am selben Ort ist?
+Wie kann ich so blöd sein, mir immer wieder den Zeh an einem Bett zu stoßen, das seit acht Jahren an derselben Stelle steht?
 
 Und plötzlich habe ich zwei Probleme.
 
-Mein Finger tut weh und ich bin wütend auf mich selbst.
+Mein Zeh tut weh und ich bin sauer auf mich selbst.
 
 Ich könnte sogar die Gelegenheit nutzen, um an andere Beweise zu erinnern, die meine Dummheit bestätigen.
 
-Ich habe Material.
+An Material fehlt es mir nicht.
 
-Und hier kommt eine Frage, die mir interessant genug erscheint, um Ihnen ein ganzes Buch zu widmen.
+Und da taucht eine Frage auf, die ich interessant genug finde, um ihr ein ganzes Buch zu widmen.
 
 **Wie viel Leid fügen wir dem Leid hinzu, das wir schon erfahren?**
 
 Bevor ich weitermache, möchte ich etwas klarstellen.
 
-Wenn du unter einem Klavier bist, werde ich versuchen, dein Klavier von dir zu entfernen.
+Wenn du unter einem Klavier liegst, versuche ich erst mal, das Klavier von dir herunterzuheben.
 
-Wir werden über deine Beziehung zu Leid reden, wenn wir uns ruhig setzen können.
+Über dein Verhältnis zum Leiden reden wir, wenn wir uns in Ruhe hinsetzen können.
 
-Es gibt Krankheiten, Verluste, Ungerechtigkeiten und wirklich schreckliche Umstände. Und wenn ich jemals den Dharma benutze, um jemandem zu erklären, der leidet, dass das Problem seine Art ist, die Realität zu interpretieren, wäre ich dankbar, wenn du mich an das Klavier erinnert hast.
+Es gibt Krankheiten, Verluste, Ungerechtigkeiten und wirklich schreckliche Lebensumstände. Falls ich jemals jemandem, der leidet, mithilfe des Dharma erkläre, sein Problem sei seine Deutung der Wirklichkeit, erinnere mich bitte an das Klavier.
 
-Sobald wir es jedoch geschafft haben, es zu entfernen, ist es mir sehr wichtig herauszufinden, warum wir ihn manchmal in den nächsten 20 Jahren immer noch tragen.
+Wenn wir es dann weggehoben haben, würde ich allerdings zu gern wissen, warum wir es manchmal noch zwanzig Jahre lang mit uns herumschleppen.
 
-Ich habe es getan.
+Ich hab’s selbst gemacht.
 
 ## Der Buddha und die Ingenieure
 
@@ -201,7 +201,7 @@ In diesem Buch werde ich mich frei bewegen, sie durch drei Vorschläge zu erreic
 
 **Lernen, uns zu konzentrieren.**
 
-**Lernen Sie unsere Erfahrung zu erforschen.**
+**Lernen, unsere Erfahrung zu erforschen.**
 
 Und jetzt wollen wir sehen, wozu sie dienen.
 
@@ -209,57 +209,57 @@ Und jetzt wollen wir sehen, wozu sie dienen.
 
 Ich versuche, eine außerordentlich wichtige Angelegenheit zu verstehen, die mit der Natur des menschlichen Bewusstseins zu tun hat.
 
-Dad!
+„Papa!“
 
-Moment mal, Schatz.
+„Einen Moment, Schatz.“
 
 Ich bin dabei, eine sehr interessante Beziehung zwischen Aufmerksamkeit, Bewusstsein und dem Erscheinen bestimmter geistiger Phänomene herzustellen.
 
-Dad!
+„Papa!“
 
-Ich komme!
+„Ich komme ja schon!“
 
-Wo war er?
+Wo war ich?
 
-Oh ja. Die Aufmerksamkeit.
+Ach ja. Die Aufmerksamkeit.
 
-Papa!
+„Papa!“
 
-Was willst du?
+„WAS WILLST DU DENN?!“
 
-Ruhe.
+Stille.
 
 Ich hebe den Kopf.
 
 Mein Sohn hat ein Bild in der Hand.
 
-Ich wollte es mir zeigen.
+Er wollte es mir zeigen.
 
 ...
 
-Schick verdammt noch mal hin.
+Verdammt noch mal.
 
-Ich habe die Natur des Bewusstseins erforscht und habe nicht erfahren, was in einem Meter Entfernung passiert.
+Da erforsche ich die Natur des Bewusstseins und kriege nicht mit, was einen Meter vor mir passiert.
 
 Wir wiederholen die Szene.
 
-Diesmal kann ich die Aufmerksamkeit von dem ablenken, was ich tue und sie zu meinem Sohn führen.
+Diesmal gelingt es mir, meine Aufmerksamkeit von meiner Arbeit abzuwenden und sie auf meinen Sohn zu richten.
 
 Konzentration.
 
-Mir ist klar, dass die Reizung aufgetaucht ist, weil jemand etwas unterbrochen hat, was ich sehr gerne weitermachen wollte.
+Ich merke, dass ich gereizt bin, weil mich jemand bei etwas unterbrochen hat, das ich furchtbar gern weitergemacht hätte.
 
-Forschung.
+Erforschen.
 
-Und ich bin sehr interessiert, was diesen Zwerg so traumhaft macht, dass er das Universum eine Weile allein das Geheimnis des Bewusstseins lösen lässt.
+Und was den Kleinen so begeistert, interessiert mich genug, um das Universum das Rätsel des Bewusstseins eine Weile ganz allein lösen zu lassen.
 
 Liebe.
 
-Mal sehen, Schatz. Zeig mir, was du getan hast.
+„Na, zeig mal, Schatz. Was hast du denn gemacht?“
 
-Vielleicht haben wir seit zwei 500 Jahren eine außerordentlich komplexe philosophische Tradition entwickelt, um einen Vater dazu zu bringen, seinen Kopf rechtzeitig zu erheben.
+Vielleicht haben wir zweieinhalbtausend Jahre lang eine ungeheuer komplexe philosophische Tradition entwickelt, damit ein Vater rechtzeitig den Kopf hebt.
 
-Und ehrlich gesagt, nur deshalb wäre es mir schon so wert gewesen.
+Und ganz ehrlich, allein dafür hätte es sich schon gelohnt.
 
 ## Eine Warnung, bevor es weitergeht
 
@@ -325,7 +325,7 @@ Wann?
 
 Wie?
 
-Und da wir schon...
+Und wenn wir schon dabei sind …
 
 Wem?
 

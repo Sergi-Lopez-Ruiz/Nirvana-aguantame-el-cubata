@@ -4,15 +4,15 @@
 
 I love making decisions at night. My capacity for self-sacrifice is bloody impressive, especially when it’s tomorrow’s Sergio who has to make the sacrifice.
 
-At half past six the alarm clock rings. The person responsible for executing the decision wants to talk to the one who made it.
+At half past six the alarm goes off. The bloke who has to carry out the decision would like a word with the bloke who made it.
 
 He's not here.
 
 ## Minutes of a rather crowded meeting
 
-You want to sleep. Another remembers how well it feels to meditate. A third person does a mathematical operation of considerable complexity to show that if I shower in four minutes and have breakfast standing, I can still sleep twelve.
+One wants to sleep. Another remembers how good meditation makes him feel. A third performs a remarkably complex calculation to prove that if I shower in four minutes and eat breakfast standing up, I can still sleep for another twelve.
 
-And there is one who, while we deliberate, has turned off the alarm clock.
+And while we’ve been deliberating, one of us has switched off the alarm.
 
 I call all of them "I." If we had to split the salary according to the hours each one works, it was going to cost me an egg to make the payrolls.
 

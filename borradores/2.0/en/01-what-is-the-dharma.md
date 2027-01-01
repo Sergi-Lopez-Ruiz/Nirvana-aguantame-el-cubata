@@ -20,11 +20,11 @@ The anger is real.
 
 ## We have a small problem
 
-Imagine you have a machine that can reproduce unpleasant experiences, generate new ones and make you suffer for events that have not yet happened and that, hopefully, will never happen.
+Imagine you had a machine that could replay unpleasant experiences, invent entirely new ones and make you suffer over things that haven’t happened yet and, with any luck, never will.
 
 Now imagine having to live with that machine twenty-four hours a day.
 
-And you can't find the damn instruction manual.
+And you can’t find the bloody instruction manual.
 
 Welcome to the human experience.
 
@@ -36,9 +36,9 @@ Can we do anything about it?
 
 And if we can, what the fuck do we have to do?
 
-I do not know whether he asked the third question exactly that way.
+I’m not sure those were his exact words for the third question.
 
-The fact is that he developed some teachings that have come to our time and that constitute the reason why you and I are sharing this book right now.
+What I do know is that his teachings have made their way down the centuries to us. They’re the reason you and I are sharing this book right now.
 
 The Dharma.
 
@@ -46,67 +46,67 @@ The Dharma.
 
 Here begins one of my difficulties with Buddhism.
 
-You ask what one word means and you end up needing to understand seven more, learn two dead languages and find out which school the gentleman who is giving you the explanation belongs to.
+You ask what one word means and end up having to understand seven more, learn two dead languages and find out which school the chap explaining it all belongs to.
 
 *Dharma* is a Sanskrit word. In Pali it’s *Dhamma*.
 
-Depending on the context, it can refer to the Buddha's teachings, the phenomena we experience, the nature of things and a few more questions than, if it's okay with you, we're going to leave you alone for the moment.
+Depending on the context, it can mean the Buddha’s teachings, the phenomena we experience, the nature of things and a few other things we’ll leave alone for now, if that’s all right with you.
 
 When I use the word Dharma in this book, I will generally be talking about Buddhist teachings and practices.
 
-Although, if you allow me a small license, there is a way to understand it that I find especially attractive.
+But if you’ll allow me a little poetic licence, there’s one way of looking at it that I particularly like.
 
 Remember the instruction manual?
 
-Well, it turns out someone's been trying to write it for a few centuries anyway.
+Turns out someone may have been trying to write it for quite a few centuries.
 
 ## Let me see if I’ve got this right
 
-Suppose I hit my little toe against the leg of the bed.
+Suppose I stub my little toe on the leg of the bed.
 
 It hurts.
 
 Very much.
 
-During the next few seconds I find that I still have an extraordinarily rich vocabulary in Castilian.
+Over the next few seconds I discover that my Spanish vocabulary is still extraordinarily rich.
 
 So far I think we can all understand each other.
 
-But then start an investigation.
+And then the investigation begins.
 
-Who the fuck moved the bed?
+Who the hell moved the bed?
 
 Because that bed wasn't there yesterday.
 
-Well, I was there.
+Well, yes, it was.
 
-He's been there eight years.
+It’s been there for eight years.
 
-How can I be such an asshole to keep banging on me with a bed that's been in the same place for eight years?
+How can I be such an idiot that I keep stubbing my toe on a bed that hasn’t moved in eight years?
 
 And suddenly I have two problems.
 
-My finger hurts and I'm angry with myself.
+My toe hurts and I’m angry with myself.
 
 I could even take the opportunity to recall other evidence that confirms my stupidity.
 
-I got material.
+I’ve got plenty to choose from.
 
-And here comes a question that I find interesting enough to dedicate to you an entire book.
+Which brings me to a question I find interesting enough to devote an entire book to.
 
 **How much suffering are we adding to the suffering we already feel?**
 
 Before we go on, I want to make something clear.
 
-If you're under a piano, I'm gonna try to get the piano off of you.
+If you’re trapped under a piano, I’ll try to get the piano off you.
 
-We'll talk about your relationship with suffering when we can sit quietly.
+We can talk about your relationship with suffering once we’ve had a chance to sit down in peace.
 
-There are diseases, losses, injustices and truly terrible circumstances. And if I ever use Dharma to explain to someone who is suffering that the problem is their way of interpreting reality, I would appreciate it if you would remind me of the piano.
+Illness, loss, injustice and all sorts of truly awful things happen to people. If I ever use the Dharma to tell someone who’s suffering that the problem is how they interpret reality, please remind me about the piano.
 
-Now, once we've managed to remove it, I'm very interested in finding out why we sometimes carry it on for the next twenty years.
+Once we’ve got it off, though, I’d dearly love to know why we sometimes spend the next twenty years carrying it around.
 
-I did.
+I’ve done it myself.
 
 ## The Buddha and the engineers
 
@@ -201,7 +201,7 @@ In this book I will take the liberty of approaching them through three proposals
 
 **Learn to focus.**
 
-**Learn how to investigate our experience.**
+**Learning to investigate our experience.**
 
 And now let's see what the hell they're for.
 
@@ -209,57 +209,57 @@ And now let's see what the hell they're for.
 
 I am trying to understand an extremely important matter related to the nature of human consciousness.
 
-—Dad!
+“Dad!”
 
-—Wait a minute, honey.
+“Just a minute, sweetheart.”
 
 I am about to establish a very interesting relationship between attention, awareness and the appearance of certain mental phenomena.
 
-—Dad!
+“Dad!”
 
-—I'm coming!
+“I said I’m coming!”
 
 Where was I?
 
-Oh, yeah. Attention.
+Oh, right. Attention.
 
-—Dad!
+“Dad!”
 
-—What do you want?
+“WHAT DO YOU WANT?!”
 
-Quiet.
+Silence.
 
 I'm raising my head.
 
 My son has a drawing in his hand.
 
-I wanted to show it to me.
+He wanted to show it to me.
 
 ...
 
-Get the fuck out of here.
+For crying out loud.
 
-I was investigating the nature of consciousness and I hadn't heard what was going on a meter away.
+There I was, investigating the nature of consciousness, and I hadn’t noticed what was happening three feet away.
 
 Let's repeat the scene.
 
-This time I am able to turn away attention from what I am doing and direct it towards my son.
+This time I manage to shift my attention from what I’m doing to my son.
 
 Concentration.
 
-I realize that irritation has appeared because someone has interrupted something I really wanted to continue doing.
+I notice I’m irritated because someone’s interrupted something I was really enjoying and wanted to keep doing.
 
-Research.
+Investigation.
 
-And I'm interested enough in what makes that dwarf look like to let the universe solve the mystery of consciousness by itself for a while.
+And I care enough about what’s got the little guy so excited to let the universe figure out the mystery of consciousness all by itself for a while.
 
 Love.
 
-—Let's see, honey. Show me what you've done.
+“Let’s see, sweetheart. Show me what you’ve made.”
 
-Perhaps we have been developing an extraordinarily complex philosophical tradition for two thousand and five hundred years to get a father to raise his head in time.
+Maybe we’ve spent two and a half thousand years developing an extraordinarily complex philosophical tradition just to get a father to look up in time.
 
-And, honestly, that's why it would seem worth it.
+And honestly, that alone would make it worth the effort.
 
 ## A word of warning before we go on
 
@@ -325,7 +325,7 @@ When?
 
 How?
 
-And, since we're...
+And while we’re at it…
 
 To whom?
 

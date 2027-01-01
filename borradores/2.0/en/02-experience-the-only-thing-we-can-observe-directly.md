@@ -6,7 +6,7 @@ Well, to me, Sergio. You just asked me yourself.
 
 All right. And whose voice did you hear when you read “Well, to me, Sergio”?
 
-I'm really interested. If we know each other, you still heard me. If you've taken this book by chance, you've had to hand me a voice without having any fucking idea how I speak. Maybe you're wearing an entire chapter with an Argentine accent.
+I’m genuinely curious. If we know each other, maybe you heard my voice. If you picked this book up by chance, you’ve had to give me a voice without having the faintest bloody idea what I sound like. For all I know, you’ve spent a whole chapter giving me an Argentinian accent.
 
 Now read it again with your mother's voice.
 
@@ -14,17 +14,17 @@ Can you?
 
 ## The man who lives inside the book
 
-I find it a terrible thing to do what we just did. From where I'm writing this I can suggest you listen to your mother. You can close the book and keep hearing it. You can even imagine what I would think of the swearing I've written.
+What we’ve just done is pretty wild. From where I’m sitting writing this, I can suggest that you listen to your mother’s voice. You can close the book and still hear her. You can even imagine what she’d have to say about all the swearing I’ve done so far.
 
-What I can't do is just stick my nose in your head to find out if it worked. You're still reading me quietly and you've heard absolutely nothing. In that case, please keep the result. I'd be very upset if we started our investigation by falsifying the data so I could get the chapter right.
+What I can’t do is peek inside your head to see whether it worked. Maybe you’re reading silently and heard absolutely nothing. If so, please hang on to that result. I’d hate for us to start our investigation by fiddling with the data just to make my chapter work.
 
-That's what just happened to you, including the possible "what does this guy say?", I'm going to call it experience.
+Whatever just happened to you, including any thought along the lines of “What’s this bloke on about?”, is what I’m going to call experience.
 
-If I hear a door slam, I can tell you that I heard a hit, that I gave a boat and suddenly I have my heart in my throat. As for saying, "he has closed so that I can find out that he is angry", I am telling you what I think is happening in someone else's head.
+If I hear a door slam, I can tell you I heard a bang, jumped and suddenly had my heart in my mouth. As soon as I add “She slammed it to let me know she’s angry”, I’m also telling you what I think is going on in someone else’s head.
 
-I have trouble with mine. Imagine yours.
+I struggle enough with my own head. Imagine how I get on with hers.
 
-The funny thing is that this explanation is also part of my experience. I can see how it appears, how convincing it is and how quickly I get up and ask for explanations. Meanwhile, a three-paired air stream continues to flow through the open window.
+The funny thing is that this explanation is part of my experience too. I can watch it take shape, see how convincing it seems and notice how quickly I’m on my feet, ready to demand an explanation. Meanwhile, there’s still a hell of a draught coming through the open window.
 
 ## My first big surprise
 
