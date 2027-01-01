@@ -1,8 +1,5 @@
 name: Publish multilingual book
 on:
-  push:
-    branches: [main]
-    paths: ["publicaciones/2.0.md"]
   release:
     types: [published]
   workflow_dispatch:
